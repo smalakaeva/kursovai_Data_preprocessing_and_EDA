@@ -31,7 +31,7 @@ https://docs.google.com/document/d/1UUHVOtWhpVRAN7AmnoKOl4-FLqoXyM6YCofPMZVFc6w/
 
 ## Структура
 
-README.md 
-autokz2019.csv - изначальный датасет
-autokz2019_clean.csv - итоговый очищенный датасет
-курсовая_авто.ipynb - код
+- README.md 
+- autokz2019.csv - изначальный датасет
+- autokz2019_clean.csv - итоговый очищенный датасет
+- курсовая_авто.ipynb - код
