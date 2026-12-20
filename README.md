@@ -29,6 +29,9 @@ https://docs.google.com/document/d/1UUHVOtWhpVRAN7AmnoKOl4-FLqoXyM6YCofPMZVFc6w/
 - Средняя выручка на автомобиль компании на 65,76% выше среднерыночной.
 - Определены сильные и слабые стороны компании и потенциальные точки роста.
 
-## Инструменты
+## Структура
 
-Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook.
+README.md 
+autokz2019.csv - изначальный датасет
+autokz2019_clean.csv - итоговый очищенный датасет
+курсовая_авто.ipynb - код
